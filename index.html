@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="./style.css">
+    <title>Exp Calcy</title>
+  </head>
+  <body>
+	<form>
+		<div class="dv">Fencing General</div>
+	
+		<label for="hits" class="frmlbl">Average hits per hour :</label>
+		<input type="number" id="hits" name="hits" class="frmfld" placeholder="" value="25" required>
+		</br>
+		<label for="hours" class="frmlbl">Average hours fenced per week :</label>
+		<input type="number" id="hours" name="hours" class="frmfld" placeholder="" value="1" required>
+		</br>
+		<label for="years" class="frmlbl">Total years fencing :</label>
+		<input type="number" id="years" name="years" class="frmfld" placeholder="" value="1" required>
+		
+		<div class="dv">Weight Lifting</div>
+		
+		<label for="lifts" class="frmlbl">Average hours lifting per week :</label>
+		<input type="number" id="lifts" name="lifts" class="frmfld" placeholder="" value="1" required>
+		
+		<div class="dv">Fencing Weapon Choices</div>
+		
+		<label for="biasLong" class="frmlbl">Bias Longsword :</label>
+		<input type="number" id="biasLong" name="biasLong" class="frmfld" placeholder="" value="50" required>
+		</br>
+		<label for="biasRapier" class="frmlbl">Bias Rapier :</label>
+		<input type="number" id="biasRapier" name="biasRapier" class="frmfld" placeholder="" value="25" required>
+		</br>
+		<label for="biasSabre" class="frmlbl">Bias Sabre :</label>
+		<input type="number" id="biasSabre" name="biasSabre" class="frmfld" placeholder="" value="25" required>
+		</br>
+		<label for="biasAxe" class="frmlbl">Bias Axe :</label>
+		<input type="number" id="biasAxe" name="biasAxe" class="frmfld" placeholder="" value="0" required>
+		</br>
+		<label for="biasArming" class="frmlbl">Bias Arming Sword :</label>
+		<input type="number" id="biasArming" name="biasArming" class="frmfld" placeholder="" value="0" required>
+		</br>
+		<label for="biasPole" class="frmlbl">Bias Polearm :</label>
+		<input type="number" id="biasPole" name="biasPole" class="frmfld" placeholder="" value="0" required>
+		</br>
+		<label for="biasSpear" class="frmlbl">Bias Spear :</label>
+		<input type="number" id="biasSpear" name="biasSpear" class="frmfld" placeholder="" value="0" required>
+	</form>
+	
+	<button class="btn" onclick="DoCalc()">Do Math</button>
+	
+	<div id="results" class="res">
+		<div class="dv">Results</div>
+		<div id="output">...</div>
+	</div>
+	
+    <script src="./script.js"></script>
+  </body>
+</html>
